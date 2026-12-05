@@ -1,3 +1,4 @@
+- 1.27.2.1: upstream image 1.27.2
 - 1.27.1.1: upstream image 1.27.1
 - 1.26.0.1: upstream image 1.26.0
 - 1.25.1.1: upstream image 1.25.1
